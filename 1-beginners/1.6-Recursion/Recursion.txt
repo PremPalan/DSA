@@ -1,0 +1,7 @@
+Recursion - When a function calls itself until a specified condition is met.
+
+Stack Overflow - when there is no terminating condition each function waits in stack for other function to finish but the stack ultimaly becomes full
+
+2 patterns 
+1) parameterized 
+2) functional - return the value
